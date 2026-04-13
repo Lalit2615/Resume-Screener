@@ -1,0 +1,13 @@
+Data Scientist / Machine Learning Engineer
+
+Overview:
+We are looking for a Data Scientist to build and evaluate predictive models. You will help us extract value from our data.
+
+Requirements:
+- Strong programming skills in Python.
+- Experience with Machine Learning frameworks like TensorFlow, PyTorch, and Scikit-Learn.
+- Knowledge of Data Analysis tools: Pandas, NumPy.
+- Familiarity with SQL and relational databases.
+- Experience with NLP and Deep Learning is a strong plus.
+- Hands-on experience with AWS or GCP.
+- Understanding of Git, CI/CD, and Docker for deployment.

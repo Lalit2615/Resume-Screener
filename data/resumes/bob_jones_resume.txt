@@ -1,0 +1,9 @@
+Karan Aujla
+Software Engineer
+
+Experience:
+Web developer with 5 years of experience building scalable applications in Java and Spring Boot.
+Familiar with frontend technologies: React, HTML, CSS, JavaScript.
+Uses Git for version control and Agile methodologies.
+Strong background in REST API development and backend architecture.
+Some data processing experience using Python but primarily focused on general application development. Excellent team management and Scrum master certified.

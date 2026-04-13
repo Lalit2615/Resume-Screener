@@ -1,0 +1,10 @@
+Ankit Patwa
+Data Scientist
+
+Experience:
+3 years of experience in data science, specializing in Artificial Intelligence and Deep Learning.
+Developed predictive models using Python, Scikit-Learn, and TensorFlow.
+Analyzed large datasets with Pandas and NumPy.
+Proficient in SQL for data extraction and building ETL pipelines.
+Deployed machine learning models to AWS using Docker and CI/CD pipelines.
+Also familiar with NLP libraries such as NLTK and text embeddings.

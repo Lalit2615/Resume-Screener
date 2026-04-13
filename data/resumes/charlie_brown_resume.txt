@@ -1,0 +1,10 @@
+Nikhil Shinde
+Junior Data Analyst
+
+Experience:
+Recent graduate with a passion for Data Analysis and telling stories with data.
+Proficient in Python and R programming.
+Used Pandas, NumPy, and Matplotlib for university capstone projects.
+Beginner knowledge of Machine Learning.
+Completed online certifications on SQL and Data Science basics.
+Looking for opportunities to learn PyTorch, TensorFlow, and AWS in a professional environment.
